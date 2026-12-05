@@ -1,0 +1,42 @@
+{
+  "threshold": 0.5075747753858693,
+  "target_precision": 0.9,
+  "test_frauds": 74,
+  "test_rows": 56746,
+  "lightgbm": {
+    "pr_auc": 0.7679,
+    "roc_auc": 0.9733,
+    "f1_macro": 0.8833,
+    "fraud_precision": 0.8644,
+    "fraud_recall": 0.6892,
+    "fraud_f1": 0.7669,
+    "confusion": [
+      [
+        56664,
+        8
+      ],
+      [
+        23,
+        51
+      ]
+    ]
+  },
+  "baseline": {
+    "pr_auc": 0.7443,
+    "roc_auc": 0.9819,
+    "f1_macro": 0.5353,
+    "fraud_precision": 0.0438,
+    "fraud_recall": 0.8919,
+    "fraud_f1": 0.0835,
+    "confusion": [
+      [
+        55231,
+        1441
+      ],
+      [
+        8,
+        66
+      ]
+    ]
+  }
+}
